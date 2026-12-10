@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Bhavy Zala</h1>
-<h3 align="center">Developer & Programmer From Nirma University , Ahmedabad.</h3>
+<p align="center">
+  Software Engineering • Agentic AI • Full-Stack Development • Cloud & DevOps
+</p>
 
-
+<p align="center">
+<a href="https://bhavy.netlify.app/">Portfolio</a> •
+<a href="https://www.linkedin.com/in/bhavy-zala-59bb76241/">LinkedIn</a> 
+<a href="https://leetcode.com/u/Bhavy_zala21/">LeetCode</a>
+</p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zalabhavy&label=Profile%20views&color=0e75b6&style=flat" alt="zalabhavy" /> </p>
 
-- 👨‍💻 My Portfolio: [Portfolio](https://bhavy.netlify.app/)
-
 - 📫 Email: zalabhavy2004@gmail.com
-
-## Connect With Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavy-zala-59bb76241/)
-
 
 ## Skills:
 <p align="center">
@@ -30,10 +30,14 @@
 - **Open Source Contributor** to projects including **Flutter**, **AsyncAPI**, and several other community-driven repositories.
 - **Top Mentor** in **GSSoC Extended 2024**, having **reviewed 50+ pull requests** and mentoring contributors throughout the program.
 - Earned the **LeetCode Knight Badge**, placing in the **Top 6%** of LeetCode users through consistent problem-solving and contest performance.
-- **Microsoft Certified Professional**:
-  - **AI-103 – Azure AI Apps and Agents Developer Associate**
-  - **AB-100 – Agentic AI Business Solutions Architect**
-  - **GH-300 – GitHub Copilot Certification**
+  
+## Certifications
 
+- AI-103 – Azure AI Apps and Agents Developer Associate
+- DP-800 – Azure Database Administrator Associate
+- DP-700 – Microsoft Fabric Data Engineer Associate
+- DP-600 – Microsoft Fabric Analytics Engineer Associate
+- AB-100 – Agentic AI Business Solutions Architect
+- GH-300 – GitHub Copilot Certification
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zalabhavy&" alt="zalabhavy" /></p>
